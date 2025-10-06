@@ -66,7 +66,7 @@ async def error(update: Update, context: ContextTypes.DEFAULT_TYPE):
 
 def main():
     # Получаем токен из переменных окружения
-    TOKEN = os.getenv('BOT_TOKEN')
+    TOKEN = os.getenv('8178786406:AAGW8d-BjnX9UjT0BpiSO3MVeeTmvxucpC0')
     if not TOKEN:
         raise ValueError("Не установлен BOT_TOKEN в переменных окружения")
 
